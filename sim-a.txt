@@ -2,4 +2,5 @@ Proyek Akhir Mata Kuliah SIM :
 1. Deploy R-Markdown melalui RPubs
 2. Menyimpan dan Melakukan kolaborasi menggunakan menggunakan Git dan Github
 3. Membuat Web App dengan R Shiny 
-4. Presentasi Web App 
+4. Presentasi 
+5. Mengerjakan Ujian 
